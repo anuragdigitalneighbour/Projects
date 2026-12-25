@@ -35,19 +35,19 @@ This document serves as the master data source for the Solar Control project. It
 
 ### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://www.solarcontrol.co.nz/services/frosted-opaque-window-films`
-  - `https://solarcontrol.co.nz/services/commercial-window-tinting/`
+  - `https://solarcontrol.co.nz/locations/lincoln/`
+  - `https://solarcontrol.co.nz/locations/rangiora/`
 - **2nd Web 2.0:**
   - `https://solarcontrol.co.nz/locations/christchurch/`
-  - `https://solarcontrol.co.nz/locations/rolleston/`
+  - `https://solarcontrol.co.nz/services/residential-window-tinting/`
 
 ### Guest Post Targets (2 Posts)
-- **1st Guest Post:** `https://www.solarcontrol.co.nz/services/frosted-opaque-window-films`
+- **1st Guest Post:** `https://solarcontrol.co.nz/services/privacy-window-film/`
 - **2nd Guest Post:** `https://solarcontrol.co.nz/locations/christchurch/`
 
 ### Article Submission Targets (2 Articles)
-- **1st Article:** `https://solarcontrol.co.nz/services/commercial-window-tinting/`
-- **2nd Article:** `https://solarcontrol.co.nz/locations/rolleston/`
+- **1st Article:** `https://solarcontrol.co.nz/locations/lincoln/`
+- **2nd Article:** `https://solarcontrol.co.nz/services/residential-window-tinting/`
 
 ---
 
