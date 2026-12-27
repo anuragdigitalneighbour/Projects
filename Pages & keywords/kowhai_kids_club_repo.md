@@ -18,31 +18,21 @@ This document serves as the master data source for the Kowhai Kids Club project.
 
 ## 2. Campaign Target Assignments
 
-### Web 2.0 Targets (4 Properties)
+### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
   - `https://kowhaikidsclub.co.nz/after-school-care/`
-  - `https://kowhaikidsclub.co.nz/oscar-subsidies/`
+  - `https://kowhaikidsclub.co.nz/before-school-care/`
 - **2nd Web 2.0:**
   - `https://kowhaikidsclub.co.nz/holiday-programme/`
   - `https://kowhaikidsclub.co.nz/oscar-subsidies/`
-- **3rd Web 2.0:**
-  - `https://kowhaikidsclub.co.nz/holiday-programme/`
-  - `https://kowhaikidsclub.co.nz/before-school-care/`
-- **4th Web 2.0:**
-  - `https://kowhaikidsclub.co.nz/before-school-care/`
-  - `https://kowhaikidsclub.co.nz/oscar-subsidies/`
 
-### Guest Post Targets (4 Posts)
+### Guest Post Targets (2 Posts)
 - **1st Guest Post:** `https://kowhaikidsclub.co.nz/after-school-care/`
 - **2nd Guest Post:** `https://kowhaikidsclub.co.nz/holiday-programme/`
-- **3rd Guest Post:** `https://kowhaikidsclub.co.nz/before-school-care/`
-- **4th Guest Post:** `https://kowhaikidsclub.co.nz/oscar-subsidies/`
 
-### Article Submission Targets (4 Articles)
+### Article Submission Targets (2 Articles)
 - **1st Article:** `https://kowhaikidsclub.co.nz/before-school-care/`
 - **2nd Article:** `https://kowhaikidsclub.co.nz/oscar-subsidies/`
-- **3rd Article:** `https://kowhaikidsclub.co.nz/holiday-programme/`
-- **4th Article:** `https://kowhaikidsclub.co.nz/after-school-care/`
 
 ---
 
