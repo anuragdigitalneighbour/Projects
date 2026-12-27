@@ -31,31 +31,21 @@ This document serves as the master data source for the Quality Care Dental proje
 
 ## 2. Campaign Target Assignments
 
-### Web 2.0 Targets (4 Properties)
+### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://qualitycaredental.co.nz/services/dental-implants-in-auckland/`
-  - `https://qualitycaredental.co.nz/services/iv-sedation-dentistry-in-auckland/`
-- **2nd Web 2.0:**
-  - `https://qualitycaredental.co.nz/services/root-canal-treatment-in-auckland/`
-  - `https://qualitycaredental.co.nz/services/teeth-whitening-in-auckland/`
-- **3rd Web 2.0:**
-  - `https://qualitycaredental.co.nz/services/tooth-crowns-in-auckland/`
-  - `https://qualitycaredental.co.nz/services/tooth-dentures-in-auckland/`
-- **4th Web 2.0:**
   - `https://qualitycaredental.co.nz/services/tooth-extraction-in-auckland/`
-  - `https://qualitycaredental.co.nz/services/tooth-filling-in-auckland/`
+  - `https://qualitycaredental.co.nz/services/dental-implants-in-auckland/`
+- **2nd Web 2.0:**
+  - `https://qualitycaredental.co.nz/services/tooth-crowns-in-auckland/`
+  - `https://qualitycaredental.co.nz/services/teeth-whitening-in-auckland/`
 
-### Guest Post Targets (4 Posts)
-- **1st Guest Post:** `https://qualitycaredental.co.nz/services/dental-implants-in-auckland/`
-- **2nd Guest Post:** `https://qualitycaredental.co.nz/services/root-canal-treatment-in-auckland/`
-- **3rd Guest Post:** `https://qualitycaredental.co.nz/services/tooth-crowns-in-auckland/`
-- **4th Guest Post:** `https://qualitycaredental.co.nz/services/tooth-extraction-in-auckland/`
+### Guest Post Targets (2 Posts)
+- **1st Guest Post:** `https://qualitycaredental.co.nz/services/tooth-extraction-in-auckland/`
+- **2nd Guest Post:** `https://qualitycaredental.co.nz/services/tooth-crowns-in-auckland/`
 
-### Article Submission Targets (4 Articles)
-- **1st Article:** `https://qualitycaredental.co.nz/services/iv-sedation-dentistry-in-auckland/`
+### Article Submission Targets (2 Articles)
+- **1st Article:** `https://qualitycaredental.co.nz/services/dental-implants-in-auckland/`
 - **2nd Article:** `https://qualitycaredental.co.nz/services/teeth-whitening-in-auckland/`
-- **3rd Article:** `https://qualitycaredental.co.nz/services/tooth-dentures-in-auckland/`
-- **4th Article:** `https://qualitycaredental.co.nz/services/tooth-filling-in-auckland/`
 
 ---
 
