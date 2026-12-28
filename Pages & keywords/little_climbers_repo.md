@@ -27,31 +27,21 @@ This document serves as the master data source for the Little Climbers project. 
 
 ## 2. Campaign Target Assignments
 
-### Web 2.0 Targets (4 Properties)
+### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://littleclimbers.co.nz/childcare-centre-in-otara/`
   - `https://littleclimbers.co.nz/childcare-centre-in-mangere/`
-- **2nd Web 2.0:**
   - `https://littleclimbers.co.nz/childcare-centre-in-east-tamaki/`
-  - `https://littleclimbers.co.nz/childcare-centre-in-pukekohe/`
-- **3rd Web 2.0:**
-  - `https://littleclimbers.co.nz/childcare-centre-in-clendon-park/`
+- **2nd Web 2.0:**
+  - `https://littleclimbers.co.nz/kindergarten-in-auckland/`
   - `https://littleclimbers.co.nz/home-based-childcare-in-auckland/`
-- **4th Web 2.0:**
-  - `https://littleclimbers.co.nz/kindergarten-in-otara/`
-  - `https://littleclimbers.co.nz/kindergarten-in-pukekohe/`
 
-### Guest Post Targets (4 Posts)
-- **1st Guest Post:** `https://littleclimbers.co.nz/childcare-centre-in-otara/`
-- **2nd Guest Post:** `https://littleclimbers.co.nz/childcare-centre-in-east-tamaki/`
-- **3rd Guest Post:** `https://littleclimbers.co.nz/childcare-centre-in-clendon-park/`
-- **4th Guest Post:** `https://littleclimbers.co.nz/kindergarten-in-otara/`
+### Guest Post Targets (2 Posts)
+- **1st Guest Post:** `https://littleclimbers.co.nz/childcare-centre-in-mangere/`
+- **2nd Guest Post:** `https://littleclimbers.co.nz/kindergarten-in-auckland/`
 
-### Article Submission Targets (4 Articles)
-- **1st Article:** `https://littleclimbers.co.nz/childcare-centre-in-mangere/`
-- **2nd Article:** `https://littleclimbers.co.nz/childcare-centre-in-pukekohe/`
-- **3rd Article:** `https://littleclimbers.co.nz/home-based-childcare-in-auckland/`
-- **4th Article:** `https://littleclimbers.co.nz/kindergarten-in-pukekohe/`
+### Article Submission Targets (2 Articles)
+- **1st Article:** `https://littleclimbers.co.nz/childcare-centre-in-east-tamaki/`
+- **2nd Article:** `https://littleclimbers.co.nz/home-based-childcare-in-auckland/`
 
 ---
 
