@@ -40,19 +40,19 @@ This document serves as the master data source for the Digital Neighbour project
 
 ### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://www.digitalneighbour.nz/seo/ai-seo/`
-  - `https://www.digitalneighbour.nz/seo/ecommerce/`
+  - `https://www.digitalneighbour.nz/seo/christchurch/`
+  - `https://www.digitalneighbour.nz/seo/auckland/`
 - **2nd Web 2.0:**
+  - `https://www.digitalneighbour.nz/seo/ai-seo/`
   - `https://www.digitalneighbour.nz/seo/ai-seo/auckland/`
-  - `https://www.digitalneighbour.nz/seo/ai-seo/christchurch/`
 
 ### Guest Post Targets (2 Posts)
-- **1st Guest Post:** `https://www.digitalneighbour.nz/seo/ai-seo/`
-- **2nd Guest Post:** `https://www.digitalneighbour.nz/seo/ai-seo/auckland/`
+- **1st Guest Post:** `https://www.digitalneighbour.nz/seo/christchurch/`
+- **2nd Guest Post:** `https://www.digitalneighbour.nz/seo/auckland/`
 
 ### Article Submission Targets (2 Articles)
-- **1st Article:** `https://www.digitalneighbour.nz/seo/ecommerce/`
-- **2nd Article:** `https://www.digitalneighbour.nz/seo/ai-seo/christchurch/`
+- **1st Article:** `https://www.digitalneighbour.nz/seo/ai-seo/`
+- **2nd Article:** `https://www.digitalneighbour.nz/seo/ai-seo/auckland/`
 
 ---
 
